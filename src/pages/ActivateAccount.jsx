@@ -1,6 +1,7 @@
 import AuthLayout from "../components/auth/AuthLayout";
 import AuthCard from "../components/auth/AuthCard";
 import AuthTabs from "../components/auth/AuthTabs";
+import { Link } from "react-router-dom";
 
 export default function ActivateAccount() {
   return (
@@ -21,12 +22,12 @@ export default function ActivateAccount() {
         {/* Reference Number */}
         <div className="mt-8">
           <label className="mb-2 block text-sm font-medium text-white">
-            Reference Number
+            Reference Number / Invitation Code
           </label>
 
           <input
             type="text"
-            placeholder="Enter reference number"
+            placeholder="Reference number"
             className="h-[50px] w-full rounded-lg border border-[#F8E58E]/70 bg-transparent px-4 text-white placeholder:text-[#7A8599] outline-none transition focus:border-[#F8E58E] focus:shadow-[0_0_18px_rgba(248,229,142,.25)]"
           />
         </div>
@@ -34,7 +35,7 @@ export default function ActivateAccount() {
         {/* Email */}
         <div className="mt-6">
           <label className="mb-2 block text-sm font-medium text-white">
-            Email Address
+            Email
           </label>
 
           <input
@@ -47,6 +48,7 @@ export default function ActivateAccount() {
         {/* Date of Birth */}
         <div className="mt-6">
           <label className="mb-2 block text-sm font-medium text-white">
+            
             Date of Birth
           </label>
 
@@ -65,10 +67,16 @@ export default function ActivateAccount() {
 
         {/* Footer */}
         <p className="mt-8 text-center text-[13px] text-[#BEBEBE]">
-          Already have an activated account?{" "}
-          <span className="cursor-pointer text-[#F5DD79] hover:underline">
+          Already active? {" "}
+          {/* <span className="cursor-pointer text-[#F5DD79] hover:underline">
             Sign In
-          </span>
+          </span> */}
+          <Link
+            to="/login"
+            className="cursor-pointer text-[#F5DD79] hover:underline"
+          >
+            Sign In
+          </Link>
         </p>
       </AuthCard>
     </AuthLayout>

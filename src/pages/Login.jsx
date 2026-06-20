@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Eye, EyeOff } from "lucide-react";
-
+import { Link } from "react-router-dom";
 import AuthLayout from "../components/auth/AuthLayout";
 import AuthCard from "../components/auth/AuthCard";
 import AuthTabs from "../components/auth/AuthTabs";
@@ -73,9 +73,15 @@ export default function Login() {
             Keep me signed in
           </label>
 
-          <button className="text-sm text-[#F5DD79] hover:underline">
+          {/* <button className="text-sm text-[#F5DD79] hover:underline">
             Forgot Password?
-          </button>
+          </button> */}
+          <Link
+            to="/forgot-password"
+            className="text-sm text-[#F5DD79] hover:underline"
+          >
+  Forgot Password?
+</Link>
         </div>
 
         {/* Sign In Button */}

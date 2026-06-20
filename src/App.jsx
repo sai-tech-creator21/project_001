@@ -8,11 +8,14 @@ import ActivateAccount from "./pages/ActivateAccount";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import ForgotPassword from "./pages/ForgotPassword";
 import ChangePassword from "./pages/ResetPassword";
+import LandingPage from "./pages/Landing";
+
 
 export default function App() {
   return (
   <BrowserRouter>
       <Routes>
+        <Route path="/" element={<LandingPage />} />
         <Route path="/login" element={<Login />} />
         <Route path="/activate" element={<ActivateAccount />} />
         <Route path="/forgot-password" element={<ForgotPassword />} />

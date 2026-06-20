@@ -37,7 +37,7 @@ export default function AuthLayout({ children }) {
 
         {children}
 
-        <p className="mt-10 pb-5 text-sm text-[#9DA3AF]">
+        <p className="mt-auto pb-5 text-sm text-[#9DA3AF]">
           © 2026 Full Impact Ireland. All rights reserved.
         </p>
 
